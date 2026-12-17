@@ -1,0 +1,25 @@
+{
+  "name": "goit-markup-hw-03",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "format": "prettier --write index.html css/styles.css package.json .github/workflows/static.yml",
+    "format:check": "prettier --check index.html css/styles.css package.json .github/workflows/static.yml"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gulbaharCodeDesigner/goit-markup-hw-03.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gulbaharCodeDesigner/goit-markup-hw-03/issues"
+  },
+  "homepage": "https://gulbaharCodeDesigner.github.io/goit-markup-hw-03/",
+  "devDependencies": {
+    "prettier": "^3.9.6"
+  }
+}
